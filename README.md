@@ -1,4 +1,4 @@
-```html
+
 <!-- ================= HERO SECTION ================= -->
 
 <div align="center">
@@ -255,4 +255,3 @@ Continuously experimenting with new ideas in AI.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:050816,40:43218B,100:087EA4&section=footer"/>
 
-```
