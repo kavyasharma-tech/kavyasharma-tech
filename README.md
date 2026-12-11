@@ -196,5 +196,63 @@ Continuously experimenting with new ideas in AI.
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kavyasharma-tech&theme=tokyonight&hide_border=true&background=0D1117&ring=9D8CFF&fire=00C9FF&currStreakLabel=9D8FF"/
+<img width="75%" src="https://streak-stats.demolab.com?user=kavyasharma-tech&theme=tokyonight&hide_border=true&background=0D1117&ring=9D8CFF&fire=00C9FF&currStreakLabel=9D8FF"/>
 
+</div>
+
+---
+
+<h2 align="center">🌠 Contribution Activity</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kavyasharma-tech&bg_color=0D1117&color=9D8CFF&line=00C9FF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey"/>
+
+</div>
+
+---
+
+<!-- ================= TROPHIES ================= -->
+
+<h2 align="center">🏆 Achievements & Milestones</h2>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=kavyasharma-tech&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+<h2 align="center">🌐 Let's Connect</h2>
+
+<div align="center">
+
+<a href="https://github.com/kavyasharma-tech">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<!-- Replace YOUR_LINKEDIN_USERNAME with your actual LinkedIn profile URL -->
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 💜 Thanks for Exploring My Universe!
+
+*Every great innovation begins with curiosity.*
+
+**Code. Create. Experiment. Repeat.**
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:050816,40:43218B,100:087EA4&section=footer"/>
+
+```
