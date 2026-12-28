@@ -170,7 +170,7 @@ An AI-powered fact-checking chatbot that uses Machine Learning, NLP and Wikipedi
 </a>
 
 <!-- Replace the placeholder below with your actual LinkedIn URL -->
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/kavyasharmaaa/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
