@@ -140,11 +140,12 @@ An AI-powered fact-checking chatbot that uses Machine Learning, NLP and Wikipedi
 
 ## 📚 Currently Learning
 
-- Advanced Machine Learning
+- Machine Learning
 - Deep Learning
 - Natural Language Processing
 - Computer Vision
 - AI-powered application development
+- Devops
 
 ---
 
