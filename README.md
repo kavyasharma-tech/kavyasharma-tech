@@ -156,6 +156,7 @@ An AI-powered fact-checking chatbot that uses Machine Learning, NLP and Wikipedi
 <img src="https://img.shields.io/badge/Computer_Vision-238636?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NLP-D00000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DevOps-326CE5?style=for-the-badge&logo=azuredevops&logoColor=white"/>
 </p>
 
 ---
