@@ -1,9 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Kavya Sharma
-
-### <span style="color:#58A6FF">AI/ML Engineer | Computer Vision Enthusiast</span>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=70&lines=Hi%2C+I'm+Kavya+Sharma+%F0%9F%91%8B;AI%2FML+Engineer;Computer+Vision+Enthusiast;Building+Intelligent+Things+%F0%9F%9A%80" alt="Typing SVG"/>
 
 **Building Intelligent Things 🚀**
 
@@ -41,7 +39,6 @@ I enjoy exploring new technologies, developing intelligent applications and solv
 | 🛠️ Tech Stack | [My Skills](#️-tech-stack) |
 | 🚀 Projects | [Explore Projects](#-featured-projects) |
 | 📚 Learning | [Currently Learning](#-currently-learning) |
-| 📊 Statistics | [GitHub Activity](#-github-statistics) |
 | 🤝 Contact | [Connect With Me](#-connect-with-me) |
 
 ---
@@ -164,20 +161,6 @@ An AI-powered fact-checking chatbot that uses Machine Learning, NLP and Wikipedi
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kavyasharma-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavyasharma-tech&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=kavyasharma-tech&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -204,3 +187,4 @@ An AI-powered fact-checking chatbot that uses Machine Learning, NLP and Wikipedi
 ⭐ If you like my work, feel free to explore my repositories.
 
 </div>
+
