@@ -9,7 +9,6 @@
 <a href="https://github.com/kavyasharma-tech">
 <img src="https://img.shields.io/badge/GitHub-kavyasharma--tech-181717?style=for-the-badge&logo=github"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=kavyasharma-tech&color=8957e5&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
 </div>
